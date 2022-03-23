@@ -10,3 +10,7 @@
 ## やること一覧
 
 * https://github.com/herohoro/easy-notion-blog-02/issues
+
+## 学んだことを整理
+
+* herohoroブログ https://herohoro.com
