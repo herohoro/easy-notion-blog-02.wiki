@@ -5,7 +5,7 @@
 
 ## タスク管理
 
-* https://github.com/herohoro/easy-notion-blog-02/projects
+* やりたいことstep note https://github.com/herohoro/easy-notion-blog-02/projects
 
 ## やること一覧
 
