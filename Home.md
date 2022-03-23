@@ -7,7 +7,7 @@
 
 * やりたいことstep note https://github.com/herohoro/easy-notion-blog-02/projects
 
-## やること一覧
+## やりたいこと一覧
 
 * https://github.com/herohoro/easy-notion-blog-02/issues
 
