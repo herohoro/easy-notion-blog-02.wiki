@@ -1,6 +1,7 @@
 ## 目次
 
 * Reactの学習　　https://github.com/herohoro/React_learn/blob/main/README.md
+* Blogの学習 https://github.com/herohoro/Blog_learn/wiki
 
 
 ## タスク管理
